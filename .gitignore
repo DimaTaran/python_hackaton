@@ -1,0 +1,13 @@
+# Віртуальне середовище (відтворюється з requirements.txt)
+.venv/
+
+# Кеш Python
+__pycache__/
+*.pyc
+
+# Контрольні точки Jupyter
+.ipynb_checkpoints/
+
+ruff_cache/
+
+.idea
